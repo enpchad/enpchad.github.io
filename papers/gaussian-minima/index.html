@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The minimum of squared Gaussian projections. Sharp bound and equality cases · enpchad</title>
+  <meta name="description" content="Kunisky’s Gaussian minima conjecture for the second moment. A proposed sharp inequality and equality conditions for all correlation matrices, including singular ones.">
+  <link rel="canonical" href="https://enpchad.github.io/papers/gaussian-minima/">
+  <meta name="referrer" content="no-referrer">
+  <meta name="citation_title" content="The minimum of squared Gaussian projections. Sharp bound and equality cases">
+  <meta name="citation_online_date" content="2026/12/20">
+  <meta name="citation_pdf_url" content="https://enpchad.github.io/papers/gaussian-minima/Paper.pdf">
+  <meta name="citation_language" content="en">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The minimum of squared Gaussian projections. Sharp bound and equality cases">
+  <meta property="og:description" content="Kunisky’s Gaussian minima conjecture for the second moment. A proposed sharp inequality and equality conditions for all correlation matrices, including singular ones.">
+  <meta property="og:url" content="https://enpchad.github.io/papers/gaussian-minima/">
+  <link rel="alternate" type="application/pdf" href="Paper.pdf" title="Full manuscript">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16'/%3E%3Cpath d='M4 16h24M16 4v24M7.5 7.5l17 17m0-17-17 17' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E">
+  <style>
+    * { box-sizing: border-box }
+    body { max-width: 860px; padding: clamp(32px, 6vh, 60px) clamp(22px, 5vw, 52px) 36px; margin: auto;
+      color: #181818; background: white; font: 18px/1.55 Georgia, "Times New Roman", serif }
+    header, nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px }
+    header { justify-content: space-between; border-bottom: 1.5px solid; padding-bottom: 17px }
+    header span { font: italic 22px Georgia, serif }
+    header, nav, footer, .meta { font: 14px/1.6 Arial, Helvetica, sans-serif }
+    header a { text-decoration: none }
+    a { color: inherit; text-decoration-color: #999; text-underline-offset: 4px; text-decoration-thickness: 1px }
+    a:hover, a:focus-visible { text-decoration: underline; text-decoration-color: currentColor }
+    a:focus-visible { outline: 2px solid; outline-offset: 4px }
+    h1, h2 { font-weight: normal; line-height: 1.16; text-wrap: balance }
+    h1 { font-size: clamp(30px, 5vw, 42px); letter-spacing: -.03em; margin: 10px 0 16px }
+    h2 { font-size: 27px; letter-spacing: -.02em; margin: 30px 0 10px }
+    .meta { color: #595959; margin-top: 25px; font-size: 13px }
+    p { margin: 0 0 12px }
+    .formula { font-size: clamp(18px, 3vw, 23px); text-align: center; margin: 18px 0 }
+    sub { font-size: .72em; line-height: 0 }
+    ul { padding-left: 1.1em; margin: 0; font-size: 16px }
+    li { margin-bottom: 9px }
+    footer { border-top: 1px solid #ccc; padding-top: 20px; margin-top: 30px; color: #555 }
+    @media (max-width: 560px) { body { font-size: 17px } nav { gap: 8px 16px } }
+  </style>
+</head>
+<body>
+  <header><a href="/">← Mathematical research</a><span>enpchad</span></header>
+  <main>
+    <article>
+      <div class="meta"><time datetime="2026-12-20">20 December 2026</time> · AI-generated preprint · Awaiting independent review</div>
+      <h1>The minimum of squared Gaussian projections. Sharp bound and equality cases</h1>
+      <nav aria-label="Manuscript and supporting materials">
+        <a href="Paper.pdf">PDF</a>
+        <a href="https://github.com/enpchad/kunisky-gaussian-minima/blob/main/Paper.tex">LaTeX</a>
+        <a href="https://github.com/enpchad/kunisky-gaussian-minima/blob/main/VERIFICATION.md">Verification</a>
+        <a href="https://github.com/enpchad/kunisky-gaussian-minima">GitHub</a>
+      </nav>
+      <h2>Abstract</h2>
+      <p>We present a proposed proof that the least possible expectation of the smallest square in a family of <i>n</i> jointly Gaussian random variables with zero means and unit variances is 1 − (<i>n</i>/π) sin(π/<i>n</i>). Equality characterizes <i>n</i> equally spaced lines in a plane. The argument compares two estimates for the second moment of the average absolute projection. One uses the Gaussian density on the cells where a given projection attains the minimum. The other uses the covering multiplicity of a system of strips and its Fourier coefficients. Near a plane we estimate the displacement of intervals directly. We also give a separate survival probability comparison for rank at most four or for at most five variables. Finite calculations in rational arithmetic check the constants.</p>
+      <h2>Proposed theorem</h2>
+      <p>Let <i>X</i>₁, …, <i>X</i>ₙ be centered jointly Gaussian variables with unit variances, for <i>n</i> ≥ 2. Their correlation matrix may be singular. The proposed bound is</p>
+      <p class="formula">𝔼[min<sub>1 ≤ i ≤ n</sub> <i>X</i><sub>i</sub>²] ≥ 1 − (<i>n</i>/π) sin(π/<i>n</i>).</p>
+      <p>Equality holds precisely when, up to sign changes and a permutation, the vector has the same law as the projections of a standard planar Gaussian onto <i>n</i> equally spaced lines.</p>
+      <p>The general comparison at every positive threshold in Kunisky’s Conjecture 3.1 lies beyond this result. Proposition 7 treats that comparison for at most five variables or rank at most four.</p>
+      <h2>Selected references</h2>
+      <ul>
+        <li>A. E. Litvak (2018). <a href="https://doi.org/10.1007/978-3-319-71834-7_5">Around the simplex mean width conjecture</a>.</li>
+        <li>D. Kunisky (2026). <a href="https://arxiv.org/abs/2605.02023">A revision of Litvak’s conjecture on Gaussian minima and a volumetric zone conjecture</a>.</li>
+        <li>A. Holm (2026). <a href="https://doi.org/10.5281/zenodo.25369114">Spherical zones, Gaussian minima, and Kunisky’s volumetric zone conjecture</a>.</li>
+        <li>cyclemath (2026). <a href="https://github.com/cyclemath/weighted-volumetric-zone-conjecture">The weighted volumetric zone conjecture in rank at most four</a>.</li>
+      </ul>
+    </article>
+  </main>
+  <footer>
+    <p>This manuscript is unsigned. I coordinated the project as enpchad. OpenAI Codex generated the mathematical arguments, manuscript and verification code. <a href="https://github.com/enpchad/kunisky-gaussian-minima/blob/main/AI_DISCLOSURE.md">Research process</a></p>
+  </footer>
+</body>
+</html>
