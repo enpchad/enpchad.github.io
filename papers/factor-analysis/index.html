@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sharp local tests for real factor analysis and off-diagonal Gram representations · enpchad</title>
+  <meta name="description" content="A proposed sharp finiteness threshold for real factor analysis, with a nine-variable counterexample for three factors and an extension to off-diagonal Gram representations.">
+  <link rel="canonical" href="https://enpchad.github.io/papers/factor-analysis/">
+  <meta name="referrer" content="no-referrer">
+  <meta name="citation_title" content="Sharp local tests for real factor analysis and off-diagonal Gram representations">
+  <meta name="citation_online_date" content="2026/12/21">
+  <meta name="citation_pdf_url" content="https://enpchad.github.io/papers/factor-analysis/Paper.pdf">
+  <meta name="citation_language" content="en">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Sharp local tests for real factor analysis and off-diagonal Gram representations">
+  <meta property="og:description" content="A proposed sharp finiteness threshold for real factor analysis, with a nine-variable counterexample for three factors and an extension to off-diagonal Gram representations.">
+  <meta property="og:url" content="https://enpchad.github.io/papers/factor-analysis/">
+  <link rel="alternate" type="application/pdf" href="Paper.pdf" title="Full manuscript">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16'/%3E%3Cpath d='M4 16h24M16 4v24M7.5 7.5l17 17m0-17-17 17' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E">
+  <style>
+    * { box-sizing: border-box }
+    body { max-width: 860px; padding: clamp(32px, 6vh, 60px) clamp(22px, 5vw, 52px) 36px; margin: auto;
+      color: #181818; background: white; font: 18px/1.55 Georgia, "Times New Roman", serif }
+    header, nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px }
+    header { justify-content: space-between; border-bottom: 1.5px solid; padding-bottom: 17px }
+    header span { font: italic 22px Georgia, serif }
+    header, nav, footer, .meta { font: 14px/1.6 Arial, Helvetica, sans-serif }
+    header a { text-decoration: none }
+    a { color: inherit; text-decoration-color: #999; text-underline-offset: 4px; text-decoration-thickness: 1px }
+    a:hover, a:focus-visible { text-decoration: underline; text-decoration-color: currentColor }
+    a:focus-visible { outline: 2px solid; outline-offset: 4px }
+    h1, h2 { font-weight: normal; line-height: 1.16; text-wrap: balance }
+    h1 { font-size: clamp(30px, 5vw, 42px); letter-spacing: -.03em; margin: 10px 0 16px }
+    h2 { font-size: 27px; letter-spacing: -.02em; margin: 30px 0 10px }
+    .meta { color: #595959; margin-top: 25px; font-size: 13px }
+    p { margin: 0 0 12px }
+    .formula { font-size: clamp(18px, 3vw, 23px); text-align: center; margin: 18px 0 }
+    sub { font-size: .72em; line-height: 0 }
+    ul { padding-left: 1.1em; margin: 0; font-size: 16px }
+    li { margin-bottom: 9px }
+    footer { border-top: 1px solid #ccc; padding-top: 20px; margin-top: 30px; color: #555 }
+    @media (max-width: 560px) { body { font-size: 17px } nav { gap: 8px 16px } }
+  </style>
+</head>
+<body>
+  <header><a href="/">← Mathematical research</a><span>enpchad</span></header>
+  <main>
+    <article>
+      <div class="meta"><time datetime="2026-12-21">21 December 2026 · Version 0.1</time> · AI-generated preprint · Awaiting independent review</div>
+      <h1>Sharp local tests for real factor analysis and off-diagonal Gram representations</h1>
+      <nav aria-label="Manuscript and supporting materials">
+        <a href="Paper.pdf">PDF</a>
+        <a href="https://github.com/enpchad/factor-analysis-finiteness/blob/main/Paper.tex">LaTeX</a>
+        <a href="https://github.com/enpchad/factor-analysis-finiteness/blob/main/VERIFICATION.md">Verification</a>
+        <a href="https://github.com/enpchad/factor-analysis-finiteness">GitHub</a>
+      </nav>
+      <h2>Abstract</h2>
+      <p>How many variables must one examine at a time to decide whether a covariance matrix admits a decomposition with <i>k</i> real factors and strictly positive specific variances? The smallest order of principal submatrices that suffices is <i>N</i><sub>k</sub> = max{2<i>k</i> + 2, ⌊(<i>k</i> + 3)²/4⌋}. Starting at <i>k</i> = 3, the size 2<i>k</i> + 2 discussed by Drton and Xiao no longer suffices for this real model. The sharp examples are positive definite correlation matrices. The same threshold holds for off-diagonal inner products in the closed ball or without norm bounds. The proof extracts a single subset from the data such that every realization on it extends. For data bounded by one in absolute value and the closed unit ball, the global uniform error is at most a constant depending on <i>k</i> times the square root of the worst local error. We use this estimate to bound the frequency of obstructions under weighted sampling.</p>
+      <h2>Proposed theorem</h2>
+      <p>Fix an integer <i>k</i> ≥ 0. For a real symmetric matrix Σ of order <i>n</i>, consider a representation Σ = ΛΛᵀ + diag(<i>d</i>), where Λ is a real matrix with <i>n</i> rows and <i>k</i> columns. The proposed minimum test size is</p>
+      <p class="formula"><i>N</i><sub>k</sub> = ⌊(<i>k</i> + 3)²/4⌋.</p>
+      <p>For <i>n</i> ≥ <i>N</i><sub>k</sub>, this representation exists if and only if every principal submatrix of order <i>N</i><sub>k</sub> admits one. Require either strictly positive or nonnegative specific variances throughout.</p>
+      <p>For three factors, the threshold is nine. The paper gives a positive definite correlation matrix for which each group of eight variables admits a strict fit, yet all nine together admit no fit even with zero specific variances allowed.</p>
+      <h2>Selected references</h2>
+      <ul>
+        <li>M. Drton, B. Sturmfels and S. Sullivant (2007). <a href="https://arxiv.org/abs/math/0509390">Algebraic factor analysis: tetrads, pentads and beyond</a>.</li>
+        <li>M. Drton and H. Xiao (2010). <a href="https://arxiv.org/abs/0908.1736">Finiteness of small factor analysis models</a>.</li>
+        <li>J. Draisma (2010). <a href="https://arxiv.org/abs/0811.3503">Finiteness for the k-factor model and chirality varieties</a>.</li>
+      </ul>
+    </article>
+  </main>
+  <footer>
+    <p>This manuscript is unsigned. I coordinated the project as enpchad. OpenAI Codex generated the mathematical arguments, manuscript and verification code. <a href="https://github.com/enpchad/factor-analysis-finiteness/blob/main/AI_DISCLOSURE.md">Research process</a></p>
+  </footer>
+</body>
+</html>
